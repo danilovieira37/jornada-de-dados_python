@@ -38,4 +38,3 @@ def calcular_media_avaliacoes(
 media_avaliacoes = calcular_media_avaliacoes(7, 9, 8)
 
 print(f"A média das três avaliações foi {media_avaliacoes}.")
-
